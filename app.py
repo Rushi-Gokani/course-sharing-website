@@ -138,8 +138,6 @@ def product():
 import os
 from werkzeug.utils import secure_filename
 
-import utils.transport
-import utils.session
 app.config['UPLOAD_FOLDER'] = 'static/logo/'
 
 @app.route('/admin/add_product', methods=['GET','POST'])
